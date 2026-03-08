@@ -1,0 +1,7 @@
+langchain
+langchain-core
+langchain-deepseek
+langgraph
+yfinance
+python-dotenv
+pandas
